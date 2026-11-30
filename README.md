@@ -22,8 +22,8 @@
 
 <div align="center">
   <br />
-  <a href="https://huggingface.co/blog/spacejourney/measuring-urban-quiet-acoustic-telemetry-elevation">
-    <img src="https://huggingface.co/spaces/spacejourney/sensory-impact-explorer/resolve/main/assets/og-sensory-earth.png" width="100%" alt="Space Journey — Sensory Earth & Acoustic Telemetry (SIS Index v3.0)" style="border-radius: 14px; box-shadow: 0 8px 32px rgba(232, 197, 125, 0.3); border: 1px solid rgba(232, 197, 125, 0.45);" />
+  <a href="https://spacejourney.app/earth/">
+    <img src="./assets/sensory-earth-pingpong.gif" width="100%" alt="Sensory Earth — animated globe preview; open the interactive experience" />
   </a>
   <p>
     <b>📖 Official Technical Publication (Hugging Face Blog · DR 88):</b> <br />
