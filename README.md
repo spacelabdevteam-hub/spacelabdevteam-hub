@@ -23,7 +23,7 @@
 <div align="center">
   <br />
   <a href="https://spacejourney.app/earth/">
-    <img src="./assets/sensory-earth-pingpong.gif" width="100%" alt="Sensory Earth — animated globe preview; open the interactive experience" />
+    <img src="./assets/sensory-earth-continuous.gif" width="100%" alt="Sensory Earth — animated globe preview; open the interactive experience" />
   </a>
   <p>
     <b>📖 Official Technical Publication (Hugging Face Blog · DR 88):</b> <br />
