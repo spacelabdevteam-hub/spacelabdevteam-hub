@@ -18,7 +18,7 @@
 </p>
 
 > **The 21st-Century Open Standard for Contemplative Travel, Urban Acoustic Health, and Sensory AI Routing.**  
-> *Aligned with the World Health Organization (WHO) 53 dB Lden environmental noise guidelines and cited via CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)).*
+> *Aligned with the World Health Organization (WHO) 53 dB Lden environmental noise guidelines, grounded on [Wikidata (`Q141455396`)](https://www.wikidata.org/wiki/Q141455396), and cited via CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)).*
 
 <div align="center">
   <br />
@@ -53,14 +53,14 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 
 ---
 
-## Development update · 28 November 2026
+## Development update · 10 December 2026
 
-**[London SIS v1.1 & The Sensory Atlas v2.0 (Three.js r170 + FAIR Open Data)](updates/2026-11-28-london-sis-and-atlas-v2.md)** — Completed full open-science parity for [`cities/03_london`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/tree/main/cities/03_london) (normalized CSV/JSON, Copernicus DEM GLO-90 telemetry, zero-dependency validator, Colab notebook & HF sync) and refactored [`the-sensory-atlas-prototype`](https://github.com/spacelabdevteam-hub/the-sensory-atlas-prototype) into a modular Three.js `r170` isometric (`35.264°`) viewer with automated CI.
+**New York City SIS v1.1 Open Benchmark & FAIR Citation Metadata** — Published [`cities/05_new_york`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/tree/main/cities/05_new_york) and [`spacejourney/new-york-sensory-impact-dataset`](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset) (17 verified sanctuaries, 29 EN/ES fields, ESA Copernicus DEM GLO-90 telemetry, zero-dependency validator & interactive Colab notebook), repaired Parquet Dataset Viewer config on `global-sensory-impact-benchmark`, and added `CITATION.cff` + `CONTRIBUTING.md` + Wikidata (`Q141455396`) grounding across the open benchmarks.
 
-**ES:** Lanzamiento de Londres SIS v1.1 (validador, Colab y Hugging Face) y The Sensory Atlas v2.0 modular en Three.js `r170` con CI en verde.  
-**PT:** Lançamento de Londres SIS v1.1 (validador, Colab e Hugging Face) e The Sensory Atlas v2.0 modular em Three.js `r170` com CI verde.
+**ES:** Publicación de Nueva York SIS v1.1 (17 santuarios, validador, Colab y Hugging Face con Parquet activo), reparación del Viewer global y metadatos FAIR (`CITATION.cff`, `CONTRIBUTING.md` y Wikidata `Q141455396`).  
+**PT:** Publicação de Nova York SIS v1.1 (17 santuários, validador, Colab e Hugging Face com Parquet ativo), correção do Viewer global e metadados FAIR (`CITATION.cff`, `CONTRIBUTING.md` e Wikidata `Q141455396`).
 
-*Previous update:* [22 November 2026 — Sensory Earth: music-library imports and geographic discovery](updates/2026-11-22-sensory-earth-music-import.md). Technical progress notes only; no grant-funding or eligibility claim.
+*Previous updates:* [28 November 2026 — London SIS v1.1 & The Sensory Atlas v2.0](updates/2026-11-28-london-sis-and-atlas-v2.md) · [22 November 2026 — Sensory Earth: music-library imports and geographic discovery](updates/2026-11-22-sensory-earth-music-import.md). Technical progress notes only; no grant-funding or eligibility claim.
 
 ---
 
@@ -69,7 +69,7 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 | Repository | Layer | Purpose & Live Endpoint |
 | :--- | :---: | :--- |
 | 🧠 **[`space-journey-mcp-engine`](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine)** | **AI Protocol (MCP v3.0)** | Zero-Auth **Model Context Protocol (MCP)** server & **Kairós IATA Routing Protocol** for Claude, Cursor, OpenWebUI, Llama, Mistral & Gemini. Live endpoint: `https://space-journey-engine.spacelab-mcp.workers.dev/mcp` |
-| 📊 **[`sensory-impact-score-datasets`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)** | **Open Data (CC-BY-4.0)** | Verified acoustic (`dB`), photic (`lx`), and **ESA Copernicus DEM GLO-90** urban benchmarks across **6 capitals & 94 sanctuaries** (Rome, Paris, **London v1.1**, CDMX, NYC, Miami) + zero-dependency validators & 1-Click Colab notebooks. |
+| 📊 **[`sensory-impact-score-datasets`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)** | **Open Data (CC-BY-4.0)** | Verified acoustic (`dB`), photic (`lx`), and **ESA Copernicus DEM GLO-90** urban benchmarks across **6 capitals & 94 sanctuaries** (Rome, Paris, **London v1.1**, CDMX, **New York v1.1**, Miami) + zero-dependency validators & 1-Click Colab notebooks. |
 | 🎮 **[`the-sensory-atlas-prototype`](https://github.com/spacelabdevteam-hub/the-sensory-atlas-prototype)** | **Spatial WebGL (`r170 ESM`)** | Modular **Three.js r170** isometric (`35.264°` Orthographic) viewer connected live to Rome, Paris & London FAIR datasets, Copernicus DEM relief, Web Audio soundscape & Node CI. [GitHub Pages](https://spacelabdevteam-hub.github.io/the-sensory-atlas-prototype/) · [Rome Atlas](https://spacejourney.app/play/roma-atlas/) |
 
 ---
@@ -88,8 +88,10 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 
 ---
 
-## 🌍 Live Ecosystem & Public Tools
+## 🌍 Live Ecosystem, Entity Grounding & Public Tools
 
+- **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
+- **Machine-Readable AI Manifest (`llms.txt`):** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
 - **Glama Verified MCP Connector:** [https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
 - **Sensory Impact Score (SIS) Technical Standard:** [https://spacejourney.app/standards/sensory-impact-score/](https://spacejourney.app/standards/sensory-impact-score/)
 - **Interactive 1-Click Contemplative Planner:** [https://spacejourney.app/planificador-de-viajes/](https://spacejourney.app/planificador-de-viajes/)
