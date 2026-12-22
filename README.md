@@ -18,7 +18,7 @@
 </p>
 
 > **The 21st-Century Open Standard for Contemplative Travel, Urban Acoustic Health, and Sensory AI Routing.**  
-> *Aligned with the World Health Organization (WHO) 53 dB Lden environmental noise guidelines, grounded on [Wikidata (`Q141455396`)](https://www.wikidata.org/wiki/Q141455396), and cited via CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)).*
+> *Aligned with the World Health Organization (WHO) 53 dB Lden environmental noise guidelines and cited via CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)).*
 
 <div align="center">
   <br />
@@ -55,10 +55,10 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 
 ## Development update · 10 December 2026
 
-**New York City SIS v1.1 Open Benchmark & FAIR Citation Metadata** — Published [`cities/05_new_york`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/tree/main/cities/05_new_york) and [`spacejourney/new-york-sensory-impact-dataset`](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset) (17 verified sanctuaries, 29 EN/ES fields, ESA Copernicus DEM GLO-90 telemetry, zero-dependency validator & interactive Colab notebook), repaired Parquet Dataset Viewer config on `global-sensory-impact-benchmark`, and added `CITATION.cff` + `CONTRIBUTING.md` + Wikidata (`Q141455396`) grounding across the open benchmarks.
+**New York City SIS v1.1 Open Benchmark & FAIR Citation Metadata** — Published [`cities/05_new_york`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/tree/main/cities/05_new_york) and [`spacejourney/new-york-sensory-impact-dataset`](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset) (17 verified sanctuaries, 29 EN/ES fields, ESA Copernicus DEM GLO-90 telemetry, zero-dependency validator & interactive Colab notebook), repaired Parquet Dataset Viewer config on `global-sensory-impact-benchmark`, and added `CITATION.cff` + `CONTRIBUTING.md` across the open benchmarks.
 
-**ES:** Publicación de Nueva York SIS v1.1 (17 santuarios, validador, Colab y Hugging Face con Parquet activo), reparación del Viewer global y metadatos FAIR (`CITATION.cff`, `CONTRIBUTING.md` y Wikidata `Q141455396`).  
-**PT:** Publicação de Nova York SIS v1.1 (17 santuários, validador, Colab e Hugging Face com Parquet ativo), correção do Viewer global e metadatos FAIR (`CITATION.cff`, `CONTRIBUTING.md` e Wikidata `Q141455396`).
+**ES:** Publicación de Nueva York SIS v1.1 (17 santuarios, validador, Colab y Hugging Face con Parquet activo), reparación del Viewer global y metadatos FAIR (`CITATION.cff` y `CONTRIBUTING.md`).  
+**PT:** Publicação de Nova York SIS v1.1 (17 santuários, validador, Colab e Hugging Face com Parquet ativo), correção do Viewer global e metadatos FAIR (`CITATION.cff` e `CONTRIBUTING.md`).
 
 *Previous updates:* [28 November 2026 — London SIS v1.1 & The Sensory Atlas v2.0](updates/2026-11-28-london-sis-and-atlas-v2.md) · [22 November 2026 — Sensory Earth: music-library imports and geographic discovery](updates/2026-11-22-sensory-earth-music-import.md). Technical progress notes only; no grant-funding or eligibility claim.
 
@@ -90,7 +90,6 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 
 ## 🌍 Live Ecosystem, Entity Grounding & Open Interoperability
 
-- **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
 - **Machine-Readable AI Manifest (`llms.txt`):** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
 - **Glama Verified MCP Connector:** [https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
 - **Sensory Impact Score (SIS) Technical Standard:** [https://spacejourney.app/standards/sensory-impact-score/](https://spacejourney.app/standards/sensory-impact-score/)
