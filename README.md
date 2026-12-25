@@ -98,3 +98,12 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 - **Trip Saver Browser Extension:** [https://spacejourney.app/extension-viajes-chrome-safari/](https://spacejourney.app/extension-viajes-chrome-safari/)
 - **Hugging Face Open Datasets & Space:** [https://huggingface.co/spacejourney](https://huggingface.co/spacejourney)
 - **Vendor-Agnostic Client Interoperability:** Works with local `stdio` Python runners, OpenWebUI, Ollama/Llama/Mistral, and hosted directories ([Claude Directory](https://claude.ai/directory/space-journey-contemplative-travel-sensory-havens) · [ChatGPT Directory](https://chatgpt.com/plugins/plugin_asdk_app_6ae814b9ec6c81919fcabd2a5a369e93)).
+
+---
+
+## 🚀 Latest Releases & Open-Data Suite (December 2026 · 13 HF Assets)
+
+- **Official Hugging Face Collection (13 CC-BY-4.0 Assets):** [Open Acoustic Telemetry & Contemplative AI Standards](https://huggingface.co/collections/spacejourney/open-acoustic-telemetry-and-contemplative-ai-standards-6af1e2d1b0f697cba8c107c4)
+- **SIS Urban Benchmarks (`v2.0.0`):** [sensory-impact-score-datasets/releases/tag/v2.0.0](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets/releases/tag/v2.0.0) — 5 flagship cities upgraded to **33-column trilingual schema (EN/ES/PT)** + unified **94-sanctuary Global Benchmark** (ESA Copernicus DEM GLO-90 + DuckDB `hf://` cross-joins).
+- **MCP Engine & Autonomous Pipelines (`v2.1.0`):** [space-journey-mcp-engine/releases/tag/v2.1.0](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/releases/tag/v2.1.0) — Daily **218-territory** Sensory Earth cultural drip + live **Gradio 5 Native MCP Space** ([spacejourney/sensory-earth-mcp](https://huggingface.co/spaces/spacejourney/sensory-earth-mcp)) + [GitHub Discussions](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/discussions).
+- **Cultural Grounding Benchmark (`v0.1.0`):** [cultural-grounding-benchmark/releases/tag/v0.1.0](https://github.com/spacelabdevteam-hub/cultural-grounding-benchmark/releases/tag/v0.1.0) — **380 trilingual eval questions** (ES/EN/PT) across **11 frontier LLMs** measuring cultural hallucination, citation fidelity, and route integrity.
