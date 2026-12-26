@@ -112,5 +112,5 @@ MIT-licensed utility; no private resolver or catalog included. Developed with su
 
 ## 🌐 Official Ecosystem & Channels
 
-- **Open Data & AI:** [Hugging Face (14 Assets)](https://huggingface.co/spacejourney) · [Kaggle (`spacelabteam`)](https://www.kaggle.com/spacelabteam) · [CERN Zenodo DOI](https://doi.org/10.5281/zenodo.22756473)
+- **Open Data & AI:** [Hugging Face (14 Assets)](https://huggingface.co/spacejourney) · [Kaggle (`spacelabteam`)](https://www.kaggle.com/spacelabteam) · [Kaggle 12-LLM EDA](https://www.kaggle.com/code/spacelabteam/cultural-grounding-benchmark-12-llm-eda) · [CERN Zenodo DOI](https://doi.org/10.5281/zenodo.22756473)
 - **Visual & Community Channels:** [YouTube (@SpaceJourney-by-SpaceLab)](https://www.youtube.com/@SpaceJourney-by-SpaceLab) · [Instagram (@spacejourney.app)](https://www.instagram.com/spacejourney.app/) · [TikTok (@spacejourney.app)](https://www.tiktok.com/@spacejourney.app) · [Pinterest](https://co.pinterest.com/spacejourneytravel/)
