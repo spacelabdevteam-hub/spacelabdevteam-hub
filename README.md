@@ -17,20 +17,21 @@
   <a href="https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/discussions/5"><img src="./assets/badges/discussions.svg" alt="GitHub Discussions — Peer Review Debate #5" height="20" /></a>
 </p>
 
-> **Open Agent Skills, MCP Servers, and FAIR Urban Datasets for Contemplative Travel, Acoustic Health, and AI Search.**  
+> **Vendor-Neutral Open Standards, FAIR Urban Datasets, and Plain-Text Agent Skills for Acoustic Health, Contemplative Mobility, and Open Cultural Interoperability.**  
 > *Aligned with WHO 53 dB Lden environmental noise guidelines · Archived at CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)) · 3,000+ monthly Hugging Face dataset downloads.*
 
 ---
 
-## ⚡ Install Our Open Agent Skills in 1 Command
+## ⚡ Local-First & Vendor-Neutral Interoperability (Zero Lock-In)
 
-Works across **Claude Code, Cursor, Codex, Gemini CLI, and Antigravity**:
+All core specifications are plain Markdown (`SKILL.md`), standard JSON-RPC MCP, and CC-BY-4.0 open data—designed to run **offline/locally with open-weights models (Mistral, Llama, Ollama, OpenWebUI, OpenCode)** via `git clone` and Python `stdio`, as well as any hosted MCP client:
 
 ```bash
-# 1. Contemplative Travel, Acoustic Sanctuaries & B2B Hospitality Concierge (MCP + Skill)
-npx skills add spacelabdevteam-hub/space-journey-mcp-engine
+# Option A: Direct local clone (zero external registry required)
+git clone https://github.com/spacelabdevteam-hub/space-journey-mcp-engine.git
 
-# 2. 3-Layer Social SEO & AI Search (TikTok, IG Reels, YT Shorts, GSC sc-creator-profile + Python Auditor)
+# Option B: Optional 1-command convenience installer for npm-based agent harnesses
+npx skills add spacelabdevteam-hub/space-journey-mcp-engine
 npx skills add spacelabdevteam-hub/social-seo-agent-skill
 ```
 
@@ -52,38 +53,24 @@ npx skills add spacelabdevteam-hub/social-seo-agent-skill
 
 ---
 
-## 🏛️ Flagship Open-Source Repositories
+## 🏛️ Open Digital Commons — Core Research & Infrastructure Repositories
 
-| Repository | Layer | What It Does & Quick Try |
+| Repository | Layer | Purpose & Live Open Access |
 | :--- | :---: | :--- |
-| 🧠 **[`space-journey-mcp-engine`](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine)** | **MCP + Agent Skill** | Zero-auth Streamable HTTP MCP server (`v3.9.5`) for travelers (B2C) and hotels, guides & agencies (B2B). Endpoint: `https://space-journey-engine.spacelab-mcp.workers.dev/mcp` |
-| 🔍 **[`social-seo-agent-skill`](https://github.com/spacelabdevteam-hub/social-seo-agent-skill)** | **Social SEO + AEO** | 3-layer Social SEO agent skill + zero-dependency `0–100` Python auditor covering TikTok, Instagram Reels, YouTube Shorts, Pinterest, Google `sc-creator-profile`, and AI Overviews. |
-| 🏆 **[`cultural-grounding-benchmark`](https://github.com/spacelabdevteam-hub/cultural-grounding-benchmark)** | **LLM Benchmark** | **380 trilingual evals (ES/EN/PT)** testing 13 cloud & local LLMs on cultural hallucination, citation fidelity, and route accuracy · [Live Gradio 5 Leaderboard](https://huggingface.co/spaces/spacejourney/cultural-grounding-leaderboard) |
-| 📊 **[`sensory-impact-score-datasets`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)** | **Open Data (CC-BY-4.0)** | Verified acoustic (`dB`), photic (`lx`), and **ESA Copernicus DEM GLO-90** urban benchmarks across **6 capitals & 94 sanctuaries** + Colab notebooks. |
-| 📰 **[`editorial-travel-guides`](https://github.com/spacelabdevteam-hub/editorial-travel-guides)** | **Editorial Open Index** | Structured heritage, nature & slow-travel guides index syncing autonomously to Hugging Face and MCP ([spacejourney.app/editorial/](https://spacejourney.app/editorial/)). |
-| 🎮 **[`the-sensory-atlas-prototype`](https://github.com/spacelabdevteam-hub/the-sensory-atlas-prototype)** | **Spatial WebGL (`r170`)** | Modular Three.js isometric viewer connected to FAIR datasets and Copernicus DEM relief · [Rome Atlas](https://spacejourney.app/play/roma-atlas/) |
+| 🧠 **[`space-journey-mcp-engine`](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine)** | **Open MCP + Skill** | Vendor-neutral Python `stdio` & Streamable HTTP MCP server (`v3.9.5`) for acoustic health, contemplative mobility, and civic/cultural interoperability (`https://space-journey-engine.spacelab-mcp.workers.dev/mcp`). |
+| 🏆 **[`cultural-grounding-benchmark`](https://github.com/spacelabdevteam-hub/cultural-grounding-benchmark)** | **Open LLM Eval** | **380 trilingual evals (ES/EN/PT)** testing 13 cloud & local Ollama models on cultural hallucination, citation fidelity, and route integrity · [Live Gradio 5 Leaderboard](https://huggingface.co/spaces/spacejourney/cultural-grounding-leaderboard) |
+| 📊 **[`sensory-impact-score-datasets`](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)** | **Open Data (CC-BY-4.0)** | Verified acoustic (`dB`), photic (`lx`), and **ESA Copernicus DEM GLO-90** urban benchmarks across **6 capitals & 94 sanctuaries** + zero-dependency validators & Colab notebooks. |
+| 🎮 **[`the-sensory-atlas-prototype`](https://github.com/spacelabdevteam-hub/the-sensory-atlas-prototype)** | **Spatial WebGL (`r170`)** | Modular Three.js isometric viewer connected live to FAIR datasets and Copernicus DEM relief · [Rome Atlas](https://spacejourney.app/play/roma-atlas/) |
 | 🎵 **[`music-library-kit`](https://github.com/spacelabdevteam-hub/music-library-kit)** | **Data Portability** | Dependency-free CSV/JSON music metadata preparer with local browser worker & [Hugging Face Space](https://huggingface.co/spaces/spacejourney/music-library-kit). |
+| 📰 **[`editorial-travel-guides`](https://github.com/spacelabdevteam-hub/editorial-travel-guides)** | **Editorial Open Index** | Structured heritage, nature & slow-travel guides index syncing autonomously to Hugging Face and MCP ([spacejourney.app/editorial/](https://spacejourney.app/editorial/)). |
+
+### Independent Community & Creator Utilities (MIT)
+- 🔍 **[`social-seo-agent-skill`](https://github.com/spacelabdevteam-hub/social-seo-agent-skill):** Standalone open-source 3-layer Social SEO & AI Search agent skill + zero-dependency Python `0–100` pre-publish auditor for TikTok, Instagram Reels, YouTube Shorts, Pinterest, and Google Search Console Social Channels (`sc-creator-profile`).
 
 ---
 
-## ⚡ Connect Any MCP Client in 15 Seconds (Zero-Auth Open Protocol)
+## 🌍 Live Ecosystem & Canonical Archives
 
-```json
-{
-  "mcpServers": {
-    "space-journey-engine": {
-      "url": "https://space-journey-engine.spacelab-mcp.workers.dev/mcp"
-    }
-  }
-}
-```
-
-Works with **Claude** ([Official Directory](https://claude.ai/directory/space-journey-contemplative-travel-sensory-havens)), **ChatGPT** ([Official Directory](https://chatgpt.com/plugins/plugin_asdk_app_6ae814b9ec6c81919fcabd2a5a369e93)), **Cursor**, **Codex**, **Gemini CLI**, **Antigravity**, **OpenWebUI**, and local Ollama/Mistral/DeepSeek runners.
-
----
-
-## 🌍 Live Ecosystem & Channels
-
-- **Platform & Tools:** [spacejourney.app](https://spacejourney.app/) · [Interactive Planner](https://spacejourney.app/en/itinerary-planner/) · [Sensory Earth 3D](https://spacejourney.app/earth/) · [Trip Saver Chrome Extension](https://spacejourney.app/extension-viajes-chrome-safari/) · [`llms.txt`](https://spacejourney.app/llms.txt)
-- **Open Science & AI:** [Hugging Face (11 Datasets + 4 Spaces)](https://huggingface.co/spacejourney) · [CERN Zenodo DOI `10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473) · [SIS Standard](https://spacejourney.app/standards/sensory-impact-score/)
-- **Community:** [YouTube](https://www.youtube.com/@SpaceJourney-by-SpaceLab) · [Instagram](https://www.instagram.com/spacejourney.app/) · [TikTok](https://www.tiktok.com/@spacejourney.app) · [Pinterest](https://co.pinterest.com/spacejourneytravel/) · [GitHub Discussions](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/discussions)
+- **Canonical Web & Open Standards:** [spacejourney.app](https://spacejourney.app/) · [SIS Technical Standard](https://spacejourney.app/standards/sensory-impact-score/) · [Interactive Planner](https://spacejourney.app/en/itinerary-planner/) · [Sensory Earth 3D](https://spacejourney.app/earth/) · [`llms.txt`](https://spacejourney.app/llms.txt)
+- **Open Science & AI Archives:** [CERN Zenodo DOI `10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473) · [Hugging Face (11 Datasets + 4 Spaces)](https://huggingface.co/spacejourney) · [GitHub Discussions](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/discussions)
+- **Community Channels:** [YouTube](https://www.youtube.com/@SpaceJourney-by-SpaceLab) · [Instagram](https://www.instagram.com/spacejourney.app/) · [TikTok](https://www.tiktok.com/@spacejourney.app) · [Pinterest](https://co.pinterest.com/spacejourneytravel/)
