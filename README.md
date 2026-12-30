@@ -17,14 +17,27 @@
   <a href="https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/discussions/5"><img src="./assets/badges/discussions.svg" alt="GitHub Discussions — Peer Review Debate #5" height="20" /></a>
 </p>
 
-> **Vendor-Neutral Open Standards, FAIR Urban Datasets, and Plain-Text Agent Skills for Acoustic Health, Contemplative Mobility, and Open Cultural Interoperability.**  
-> *Aligned with WHO 53 dB Lden environmental noise guidelines · Archived at CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)) · 3,000+ monthly Hugging Face dataset downloads.*
+Open acoustic standards, FAIR urban datasets, and vendor-neutral AI tools for quiet, contemplative travel. Aligned with WHO 53 dB Lden guidelines, archived at CERN Zenodo ([`10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473)), with 3,000+ monthly Hugging Face dataset downloads.
+
+<div align="center">
+  <a href="https://spacejourney.app/earth/">
+    <img src="./assets/sensory-earth-continuous.gif" width="100%" alt="Sensory Earth — animated 3D globe preview; click to open the interactive experience" />
+  </a>
+  <p>
+    <b>Technical Publication (Hugging Face Blog):</b>
+    <a href="https://huggingface.co/blog/spacejourney/measuring-urban-quiet-acoustic-telemetry-elevation">
+      <em>Measuring Urban Quiet: Acoustic Telemetry, Elevation Profiles, and the Open Sensory Impact Score (SIS v3.0)</em>
+    </a>
+    <br />
+    <sub>Daniel Adolfo Duque Romero &amp; Space Lab Research Team · Permanent CERN Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.22756473"><code>10.5281/zenodo.22756473</code></a></sub>
+  </p>
+</div>
 
 ---
 
 ## ⚡ Local-First & Vendor-Neutral Interoperability (Zero Lock-In)
 
-All core specifications are plain Markdown (`SKILL.md`), standard JSON-RPC MCP, and CC-BY-4.0 open data—designed to run **offline/locally with open-weights models (Mistral, Llama, Ollama, OpenWebUI, OpenCode)** via `git clone` and Python `stdio`, as well as any hosted MCP client:
+All core specifications are plain Markdown (`SKILL.md`), standard JSON-RPC MCP, and CC-BY-4.0 open data. They run offline and locally with open-weights models (**Mistral, Llama, Ollama, OpenWebUI, OpenCode**) via `git clone` and Python `stdio`, as well as any hosted MCP client:
 
 ```bash
 # Option A: Direct local clone (zero external registry required)
@@ -34,22 +47,6 @@ git clone https://github.com/spacelabdevteam-hub/space-journey-mcp-engine.git
 npx skills add spacelabdevteam-hub/space-journey-mcp-engine
 npx skills add spacelabdevteam-hub/social-seo-agent-skill
 ```
-
-<div align="center">
-  <br />
-  <a href="https://spacejourney.app/earth/">
-    <img src="./assets/sensory-earth-continuous.gif" width="100%" alt="Sensory Earth — animated globe preview; open the interactive experience" />
-  </a>
-  <p>
-    <b>📖 Official Technical Publication (Hugging Face Blog):</b> <br />
-    <a href="https://huggingface.co/blog/spacejourney/measuring-urban-quiet-acoustic-telemetry-elevation">
-      <em>Measuring Urban Quiet: Acoustic Telemetry, Elevation Profiles, and the Open Sensory Impact Score (SIS v3.0)</em>
-    </a>
-    <br />
-    <sub>Authored by Daniel Adolfo Duque Romero & Space Lab Research Team · Permanent CERN Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.22756473"><code>10.5281/zenodo.22756473</code></a></sub>
-  </p>
-  <br />
-</div>
 
 ---
 
@@ -64,13 +61,13 @@ npx skills add spacelabdevteam-hub/social-seo-agent-skill
 | 🎵 **[`music-library-kit`](https://github.com/spacelabdevteam-hub/music-library-kit)** | **Data Portability** | Dependency-free CSV/JSON music metadata preparer with local browser worker & [Hugging Face Space](https://huggingface.co/spaces/spacejourney/music-library-kit). |
 | 📰 **[`editorial-travel-guides`](https://github.com/spacelabdevteam-hub/editorial-travel-guides)** | **Editorial Open Index** | Structured heritage, nature & slow-travel guides index syncing autonomously to Hugging Face and MCP ([spacejourney.app/editorial/](https://spacejourney.app/editorial/)). |
 
-### Independent Community & Creator Utilities (MIT)
-- 🔍 **[`social-seo-agent-skill`](https://github.com/spacelabdevteam-hub/social-seo-agent-skill):** Standalone open-source 3-layer Social SEO & AI Search agent skill + zero-dependency Python `0–100` pre-publish auditor for TikTok, Instagram Reels, YouTube Shorts, Pinterest, and Google Search Console Social Channels (`sc-creator-profile`).
+### Independent Community & Creator Utilities ([Space Lab](https://www.spacelab.network) · MIT)
+- 🔍 **[`social-seo-agent-skill`](https://github.com/spacelabdevteam-hub/social-seo-agent-skill):** Standalone open-source 3-layer Social SEO & AI Search agent skill + zero-dependency Python `0–100` pre-publish auditor for TikTok, Instagram Reels, YouTube Shorts, Pinterest, and Google Search Console Social Channels (`sc-creator-profile`), field-tested on Space Journey.
 
 ---
 
 ## 🌍 Live Ecosystem & Canonical Archives
 
-- **Canonical Web & Open Standards:** [spacejourney.app](https://spacejourney.app/) · [SIS Technical Standard](https://spacejourney.app/standards/sensory-impact-score/) · [Interactive Planner](https://spacejourney.app/en/itinerary-planner/) · [Sensory Earth 3D](https://spacejourney.app/earth/) · [`llms.txt`](https://spacejourney.app/llms.txt)
+- **Canonical Web & Open Standards:** [spacejourney.app](https://spacejourney.app/) · [Space Lab](https://www.spacelab.network/) · [SIS Technical Standard](https://spacejourney.app/standards/sensory-impact-score/) · [Interactive Planner](https://spacejourney.app/en/itinerary-planner/) · [Sensory Earth 3D](https://spacejourney.app/earth/) · [`llms.txt`](https://spacejourney.app/llms.txt)
 - **Open Science & AI Archives:** [CERN Zenodo DOI `10.5281/zenodo.22756473`](https://doi.org/10.5281/zenodo.22756473) · [Hugging Face (11 Datasets + 4 Spaces)](https://huggingface.co/spacejourney) · [GitHub Discussions](https://github.com/spacelabdevteam-hub/space-journey-mcp-engine/discussions)
 - **Community Channels:** [YouTube](https://www.youtube.com/@SpaceJourney-by-SpaceLab) · [Instagram](https://www.instagram.com/spacejourney.app/) · [TikTok](https://www.tiktok.com/@spacejourney.app) · [Pinterest](https://co.pinterest.com/spacejourneytravel/)
